@@ -318,7 +318,16 @@ Every catalog entry includes `sources`. Add only claims that can be supported by
 
 ### Deployment
 
-Deployment is environment-specific. Build the static export with `npm run build`, then publish `out/` with your preferred static host or web server. Operational configuration and credentials belong outside this public repository.
+Production is e3d.ai, served by nginx from a symlinked release directory on the E3D server.
+
+```bash
+scripts/deploy.sh production   # typecheck, test, build with the production env, upload a release, flip `current`
+scripts/deploy.sh staging      # same, to https://brand.e3d.ai (noindex)
+```
+
+The production build must set `NEXT_PUBLIC_SITE_URL` and `NEXT_PUBLIC_ALLOW_INDEXING=1`; the script does this, a plain `npm run build` does not (it emits `Disallow: /`). Rollback is pointing `current` back at a previous release.
+
+`ops/nginx/e3d.ai.conf` is a copy of the live e3d.ai server block. nginx serves only an allowlist of brand paths and 301s everything else to crypto.e3d.ai, so **a new top-level page or asset path needs a `location` there**, applied on the server (back up, `nginx -t`, reload). Credentials and the deploy key stay outside this repository.
 
 ## License
 
