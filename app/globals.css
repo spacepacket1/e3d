@@ -139,3 +139,41 @@ h3 { font-size: 1.15rem; line-height: 1.25; }
 .panel ul { padding-left: 1.1em; display: grid; gap: 8px; }
 .caveat { border-left: 4px solid var(--amber); padding: 10px 14px; background: var(--surface); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; color: var(--ink-soft); }
 .crumbs { font-size: 0.9rem; color: var(--ink-soft); margin-bottom: 12px; }
+
+/* hero: brain + ecosystem intro + featured product */
+.hero-grid { display: grid; gap: 28px; grid-template-columns: minmax(0, 1fr); align-items: start; }
+.hero-copy { min-width: 0; }
+.hero-copy h1 { max-width: 20ch; }
+.brain { margin: 0; border-radius: var(--radius); overflow: hidden; background: #04060e; box-shadow: var(--shadow); aspect-ratio: 7 / 6; max-width: 28rem; width: 100%; justify-self: center; }
+.brain video { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 900px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; }
+  .brain { order: 2; position: sticky; top: 88px; max-width: none; }
+}
+@media (prefers-reduced-motion: reduce) { .brain video { display: none; } .brain { background: #04060e url("/media/brain-poster.jpg") center / cover no-repeat; } }
+
+.featured { margin-top: 32px; padding: 22px; border: 1px solid var(--accent); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); display: grid; gap: 10px; }
+.featured-label { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+.featured h2 { font-size: clamp(1.6rem, 3.6vw, 2.2rem); }
+.featured-line { font-weight: 600; }
+.featured > p { max-width: var(--measure); }
+.featured .cta-row { margin-top: 8px; }
+.featured .disagree { margin-top: 12px; }
+
+.eco-map { margin-top: 28px; }
+.eco-map img { display: block; width: 100%; height: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
+.eco-map .note { font-size: 0.8rem; color: var(--ink-soft); margin-top: 8px; }
+
+.pull { margin: 20px 0; padding: 4px 0 4px 20px; border-left: 4px solid var(--cyan); font-size: clamp(1.2rem, 2.6vw, 1.55rem); line-height: 1.35; font-weight: 600; max-width: 40ch; }
+.pull p + p { margin-top: 8px; }
+
+/* manifesto page */
+.manifesto .lede { margin-top: 12px; }
+.manifesto .eco-map { margin-bottom: 32px; }
+.toc { margin: 8px 0 40px; padding: 18px 22px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.toc ol { margin: 0; padding-left: 1.4em; display: grid; gap: 6px; columns: 2 18rem; }
+.m-section { padding-top: 40px; scroll-margin-top: 80px; }
+.m-section h2 { margin: 4px 0 16px; }
+.manifesto .prose strong { font-weight: 700; }
+.manifesto .m-section p:has(> strong:only-child) { font-size: 1.2rem; border-left: 4px solid var(--cyan); padding-left: 16px; }
+.manifesto .cta-row { margin-top: 56px; }

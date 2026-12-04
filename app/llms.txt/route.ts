@@ -11,6 +11,8 @@ export function GET() {
     "",
     `> ${SITE_DESCRIPTION}`,
     "",
+    "E3D is an open ecosystem of AI products, reusable components and experiments; E3D Pilot is its featured product. Read the manifesto: " + SITE_URL + "/manifesto/",
+    "",
     "E3D is the products brand of FutCo (https://futco.ai). The crypto app, token registry and API data live at https://crypto.e3d.ai and https://e3d.ai/api.",
     "",
   ];

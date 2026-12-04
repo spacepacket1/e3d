@@ -8,7 +8,7 @@ E3D is an open ecosystem of AI products, reusable components, and experiments. E
 
 [Explore E3D](https://e3d.ai) · [Start with E3D Pilot](https://pilot.e3d.ai) · [Browse the open-source projects](https://github.com/spacepacket1)
 
-![Conceptual map of the E3D ecosystem: people and external innovation feed a continuous discover, connect, reason, build, evaluate, and learn cycle, which produces reusable capabilities and new products.](docs/e3d-ecosystem.svg)
+![Conceptual map of the E3D ecosystem: people and external innovation feed a continuous discover, connect, reason, build, evaluate, and learn cycle, which produces reusable capabilities and new products.](public/e3d-ecosystem.svg)
 
 > This is a conceptual map of compounding capabilities, not a literal runtime dependency diagram or a financial projection.
 
@@ -292,7 +292,7 @@ This is the source for [e3d.ai](https://e3d.ai), the umbrella site for the E3D e
 - `src/content/catalog.ts` — sourced product descriptions and relationships.
 - `src/components/` — shared catalog and site components.
 - `public/` — public brand assets.
-- `docs/e3d-ecosystem.svg` — the accessible ecosystem graphic used above.
+- `public/e3d-ecosystem.svg` — the accessible ecosystem graphic used above.
 - `tests/catalog.test.ts` — catalog invariants, relationship checks, and public-link safeguards.
 - `scripts/check-export.mjs` — verifies that the static export contains required pages and does not shadow backend-owned paths.
 
