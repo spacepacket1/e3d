@@ -1,0 +1,24 @@
+{
+  "name": "e3d",
+  "version": "0.1.0",
+  "private": true,
+  "description": "e3d.ai: the E3D products brand site (static export)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/check-export.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^6.0.0",
+    "vitest": "^4.1.10"
+  }
+}

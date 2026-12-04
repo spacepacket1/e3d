@@ -1,0 +1,29 @@
+import { COMPANY_URL, buildMetadata } from "@/lib/site";
+
+export const metadata = buildMetadata({
+  title: "About",
+  description: "E3D is the products brand of FutCo: AI products and open-source tools, led by Pilot.",
+  path: "/about/",
+});
+
+export default function AboutPage() {
+  return (
+    <div className="section wrap prose">
+      <p className="eyebrow">About</p>
+      <h1>AI proposes. Code enforces. People decide.</h1>
+      <div className="stack" style={{ marginTop: 24 }}>
+        <p>
+          E3D is the products brand of <a href={COMPANY_URL}>FutCo</a>. We build AI systems that can be trusted with
+          real work: multi-model reasoning, evidence-backed decisions, persistent memory and on-chain intelligence.
+        </p>
+        <p>
+          We build in the open and run the products ourselves. Each product names what goes in and what comes out,
+          and most have open code behind them. The open-source projects are MIT licensed.
+        </p>
+        <p>
+          For the company, consulting and the wider set of projects, visit <a href={COMPANY_URL}>futco.ai</a>.
+        </p>
+      </div>
+    </div>
+  );
+}
