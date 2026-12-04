@@ -7,7 +7,7 @@ export const COMPANY_URL = "https://futco.ai";
 export const GITHUB_ORG_URL = "https://github.com/spacepacket1";
 
 export const SITE_DESCRIPTION =
-  "E3D is a family of AI products and open-source tools, led by Pilot: ask several AI models one question and see where they disagree.";
+  "E3D is an open ecosystem of AI products, reusable components and experiments. Featured product: E3D Pilot, which asks several AI models one question and shows where they disagree.";
 
 type MetaInput = { title: string; description: string; path: string };
 

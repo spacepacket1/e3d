@@ -6,7 +6,7 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "E3D: Pilot and the E3D product family", template: "%s | E3D" },
+  title: { default: "E3D: An ever-evolving ecosystem of intelligence", template: "%s | E3D" },
   description: SITE_DESCRIPTION,
   icons: { icon: "/e3d_logo_200.png" },
   applicationName: SITE_NAME,

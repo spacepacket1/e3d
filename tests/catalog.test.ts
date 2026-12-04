@@ -51,3 +51,18 @@ describe("catalog integrity", () => {
     expect(PRODUCTS.some((p) => /mobile|iphone|app store/i.test(p.slug + p.name))).toBe(false);
   });
 });
+
+import { MANIFESTO } from "../src/content/manifesto";
+
+describe("manifesto", () => {
+  it("has the eleven numbered sections in order", () => {
+    expect(MANIFESTO.map((s) => s.n)).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
+  });
+
+  it("only links to public https GitHub repos of the org", () => {
+    const text = JSON.stringify(MANIFESTO);
+    const links = [...text.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1]);
+    expect(links.length).toBeGreaterThan(0);
+    for (const l of links) expect(l).toMatch(/^https:\/\/github\.com\/spacepacket1\/[\w-]+$/);
+  });
+});

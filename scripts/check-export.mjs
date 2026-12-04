@@ -26,7 +26,7 @@ if (clashes.length) {
   process.exit(1);
 }
 
-const must = ["index.html", "404.html", "robots.txt", "sitemap.xml", "llms.txt", "products/pilot/index.html"];
+const must = ["index.html", "404.html", "robots.txt", "sitemap.xml", "llms.txt", "products/pilot/index.html", "manifesto/index.html", "e3d-ecosystem.svg", "media/brain-spin.mp4"];
 const missing = must.filter((f) => !existsSync(join(OUT, f)) || statSync(join(OUT, f)).size === 0);
 if (missing.length) {
   console.error(`check-export: missing or empty: ${missing.join(", ")}`);

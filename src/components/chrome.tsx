@@ -14,6 +14,7 @@ export function SiteHeader() {
         <nav className="nav" aria-label="Primary">
           <Link href="/products/pilot/">Pilot</Link>
           <Link href="/products/">Products</Link>
+          <Link href="/manifesto/">Manifesto</Link>
           <Link href="/developers/">Developers</Link>
           <Link href="/about/">About</Link>
         </nav>
@@ -31,6 +32,7 @@ export function SiteFooter() {
             <h2>E3D</h2>
             <ul>
               <li><Link href="/products/">All products</Link></li>
+              <li><Link href="/manifesto/">Manifesto</Link></li>
               <li><Link href="/developers/">Developers</Link></li>
               <li><Link href="/about/">About</Link></li>
             </ul>
