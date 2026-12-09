@@ -49,6 +49,7 @@ export default function ManifestoPage() {
 
       <div className="cta-row">
         <a className="btn" href="https://pilot.e3d.ai">Start with E3D Pilot</a>
+        <Link className="btn ghost" href="/deck/">See the pitch deck</Link>
         <Link className="btn ghost" href="/products/">Explore the products</Link>
         <a className="btn ghost" href="https://github.com/spacepacket1">Browse the open source</a>
       </div>

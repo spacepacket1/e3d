@@ -177,3 +177,11 @@ h3 { font-size: 1.15rem; line-height: 1.25; }
 .manifesto .prose strong { font-weight: 700; }
 .manifesto .m-section p:has(> strong:only-child) { font-size: 1.2rem; border-left: 4px solid var(--cyan); padding-left: 16px; }
 .manifesto .cta-row { margin-top: 56px; }
+
+/* pitch deck */
+.deck .cta-row { margin-bottom: 8px; }
+.slides { list-style: none; padding: 0; margin: 32px 0 0; display: grid; gap: 28px; max-width: 64rem; }
+.slides li { scroll-margin-top: 80px; }
+.slides img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid var(--line); border-radius: var(--radius-sm); box-shadow: var(--shadow); background: var(--surface-2); }
+.slides figcaption { margin-top: 8px; font-size: 0.9rem; color: var(--ink-soft); }
+.slides figcaption span { font-family: var(--font-mono); font-size: 0.78rem; margin-right: 6px; }

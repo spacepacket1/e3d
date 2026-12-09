@@ -33,6 +33,7 @@ export function SiteFooter() {
             <ul>
               <li><Link href="/products/">All products</Link></li>
               <li><Link href="/manifesto/">Manifesto</Link></li>
+              <li><Link href="/deck/">Pitch deck</Link></li>
               <li><Link href="/developers/">Developers</Link></li>
               <li><Link href="/about/">About</Link></li>
             </ul>

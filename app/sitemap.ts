@@ -7,6 +7,6 @@ export const dynamic = "force-static";
 
 // Brand pages only. The crypto app (tokens, stories, theses) has its own sitemap on crypto.e3d.ai.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = ["/", "/manifesto/", "/products/", "/developers/", "/about/", ...PRODUCTS.map((p) => `/products/${p.slug}/`)];
+  const paths = ["/", "/manifesto/", "/deck/", "/products/", "/developers/", "/about/", ...PRODUCTS.map((p) => `/products/${p.slug}/`)];
   return paths.map((path) => ({ url: `${SITE_URL}${path}` }));
 }
