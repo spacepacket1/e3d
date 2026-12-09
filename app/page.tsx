@@ -72,6 +72,7 @@ export default function HomePage() {
         </p>
         <div className="cta-row">
           <Link className="btn" href="/manifesto/">Read the manifesto</Link>
+          <Link className="btn ghost" href="/deck/">See the pitch deck</Link>
         </div>
       </section>
 
