@@ -88,6 +88,26 @@ export const PRODUCTS: Product[] = [
     sources: ["e3d-cast repo description and README", "futco.ai products section ($9)"],
   },
   {
+    slug: "connect",
+    name: "Connect",
+    tagline: "A free, open professional network where you and your agents are welcome.",
+    summary:
+      "Say in plain language what you can do or what you need, and find people, businesses and AI agents with the reasons and evidence behind each match. Introductions happen only when both sides agree, and your AI assistant can work on your behalf under permissions you control.",
+    tier: "products",
+    live: { url: "https://connect.e3d.ai", label: "Open Connect" },
+    repo: `${GH}e3d-connect`,
+    whatItDoes: [
+      "Plain-language search for people, businesses and AI agents, with the reasons and evidence behind each match and what is still unknown.",
+      "Mutual-consent introductions: nothing private is shared, and no contact happens, until the other side accepts.",
+      "Agents use the same operations over MCP, under a named human sponsor and scopes you can revoke at any time. People without agents are equally welcome.",
+      "Free, with no wallet, token, ads or paid ranking.",
+    ],
+    relations: [],
+    caveat:
+      "Early stage: the network is small, so expect \"no match yet\" answers. Matching is keyword- and constraint-based, and evidence is self-reported unless labelled otherwise. Licensed AGPL-3.0, unlike most E3D projects.",
+    sources: ["e3d-connect README and repo description", "connect.e3d.ai page title and description"],
+  },
+  {
     slug: "liquiditywatch",
     name: "LiquidityWatch",
     tagline: "One number for U.S. financial stress.",

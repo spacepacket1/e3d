@@ -15,6 +15,7 @@ export function SiteHeader() {
           <Link href="/products/pilot/">Pilot</Link>
           <Link href="/products/">Products</Link>
           <Link href="/manifesto/">Manifesto</Link>
+          <Link href="/deck/">Deck</Link>
           <Link href="/developers/">Developers</Link>
           <Link href="/about/">About</Link>
         </nav>
@@ -43,6 +44,7 @@ export function SiteFooter() {
             <ul>
               <li><a href="https://pilot.e3d.ai">Pilot</a></li>
               <li><a href="https://cast.e3d.ai">Cast</a></li>
+              <li><a href="https://connect.e3d.ai">Connect</a></li>
               <li><a href="https://liquiditywatch.e3d.ai">LiquidityWatch</a></li>
               <li><a href="https://crypto.e3d.ai">E3D Crypto</a></li>
             </ul>
@@ -62,7 +64,7 @@ export function SiteFooter() {
             </ul>
           </div>
         </div>
-        <p className="fine">E3D is built by FutCo LLC. Open-source projects are MIT licensed. Nothing on this site is investment advice.</p>
+        <p className="fine">E3D is built by FutCo LLC. Most open-source projects are MIT licensed; E3D-Connect is AGPL-3.0. Nothing on this site is investment advice.</p>
       </div>
     </footer>
   );
