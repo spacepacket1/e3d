@@ -24,7 +24,7 @@ export default function AboutPage() {
         </p>
         <p>
           We build in the open and run the products ourselves. Each product names what goes in and what comes out,
-          and most have open code behind them. The open-source projects are MIT licensed.
+          and most have open code behind them. Most of the open-source projects are MIT licensed; E3D-Connect is AGPL-3.0.
         </p>
         <p>
           For the company, consulting and the wider set of projects, visit <a href={COMPANY_URL}>futco.ai</a>.
